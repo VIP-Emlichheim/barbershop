@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIP BARBER SHOP EMLICHHEIM</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 20px;
+            background: rgba(0, 0, 0, 0.85);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header img {
+            height: 60px;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* MOBILE MENU */
+        .menu-btn {
+            display: none;
+            font-size: 32px;
+            color: #d4af37;
+            cursor: pointer;
+            position: absolute;
+            right: 20px;
+        }
+
+        .mobile-nav {
+            display: none;
+            flex-direction: column;
+            background: #000;
+            position: absolute;
+            top: 90px;
+            right: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .mobile-nav a {
+            margin: 10px 0;
+            font-size: 20px;
+        }
+
+        /* HERO (Background Image) */
+        .hero {
+            height: 100vh;
+            background: url('background.jpg') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            text-shadow: 0 0 10px black;
+        }
+
+        .hero-sub {
+            margin-top: 10px;
+            font-size: 22px;
+            color: #d4af37;
+        }
+
+        .note-box {
+            margin-top: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-size: 20px;
+            max-width: 700px;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 40px;
+            color: #d4af37;
+        }
+
+        /* BOX STYLE */
+        .box {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            max-width: 800px;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        /* TEAM IMAGE */
+        .team-img {
+            width: 300px;
+            border-radius: 15px;
+            display: block;
+            margin: 20px auto;
+        }
+
+        /* CONTACT */
+        #contact a {
+            color: #d4af37;
+            font-size: 22px;
+        }
+
+        .call-btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #d4af37;
+            padding: 18px 40px;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 12px;
+            font-size: 22px;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 20px;
+            background: #000;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            h2 {
+                font-size: 32px;
+            }
+
+            .box {
+                width: 95%;
+            }
+        }
+    </style>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.querySelector('.mobile-nav');
+            menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="logovip.jpg" alt="Logo" />
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+        <nav>
+            <a href="#home">Startseite</a>
+            <a href="#team">Team</a>
+            <a href="#services">Service</a>
+            <a href="#gallery">Galerie</a>
+            <a href="#contact">Kontakt</a>
+        </nav>
+
+        <div class="mobile-nav">
+            <a href="#home" onclick="toggleMenu()">Startseite</a>
+            <a href="#team" onclick="toggleMenu()">Team</a>
+            <a href="#services" onclick="toggleMenu()">Service</a>
+            <a href="#gallery" onclick="toggleMenu()">Galerie</a>
+            <a href="#contact" onclick="toggleMenu()">Kontakt</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <h1>VIP BARBER SHOP EMLICHHEIM</h1>
+        <p class="hero-sub">Ohne Termin – Komm einfach vorbei!</p>
+        <div class="note-box">Perfekter Style · Premium Service · Immer Willkommen</div>
+
+        <div class="box" style="margin-top:40px;">
+            <h2>Öffnungszeiten</h2>
+            <p>
+                Montag: 10:00 – 18:00 Uhr<br>
+                Dienstag–Mittwoch: 09:00 – 18:00 Uhr<br>
+                Donnerstag–Freitag: 09:00 – 19:00 Uhr<br>
+                Samstag: 09:00 – 16:00 Uhr
+            </p>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team">
+        <h2>Unser Team</h2>
+
+        <div class="box">
+            <img src="kasem.jpg" class="team-img" />
+
+            <p><strong>Kasem – Seit 2008 Friseur mit Leidenschaft</strong></p>
+
+            <p>
+                Hey, ich bin Kasem, komme aus Nordhorn, und seit 2008 arbeite ich als Friseur – und ich liebe meinen Job!
+            </p>
+
+            <p>
+                Bei mir bekommst du einen sauberen, frischen Schnitt und ein Styling, das perfekt zu dir passt.
+                Ich nehme mir Zeit, höre zu und arbeite mit Herz.
+            </p>
+
+            <p>
+                Mir ist wichtig, dass du dich wohlfühlst und den Laden mit einem guten Gefühl verlässt.
+                Egal ob Haarschnitt, Bart oder einfach ein neues Fresh-Up – ich bin für dich da.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>Unsere Services</h2>
+        <div class="box">
+            <p>☕ Kostenloser Kaffee</p>
+            <p>😃 Gute Stimmung & entspannte Atmosphäre</p>
+            <p>📚 Magazine & Bücher für die Wartezeit</p>
+            <p>💈 Professionelle Schnitte & Bartpflege</p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <h2>Galerie</h2>
+        <div class="box">
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+            <p style="text-align:center; margin-top:10px;">Lade dein Video als <strong>video.mp4</strong> hoch.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Kontakt</h2>
+        <div class="box">
+            <p>
+                <a href="https://maps.google.com/?q=Vip Barber Shop Main Street 11, 49824 Emlichheim" target="_blank">
+                    📍 Main Street 11, 49824 Emlichheim
+                </a>
+            </p>
+
+            <a href="tel:059439856045" class="call-btn">📞 Jetzt anrufen</a>
+
+            <p style="margin-top:20px;">
+                Ihr könnt uns jederzeit während der Öffnungszeiten anrufen!
+            </p>
+        </div>
+    </section>
+
+    <footer>© 2025 VIP Barber Shop Emlichheim</footer>
+</body>
+
+</html>
